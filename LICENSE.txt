@@ -1,0 +1,140 @@
+================================================================================
+              PULMOSIGHT CLINICAL AI — PROPRIETARY SOURCE-AVAILABLE
+                    HEALTHCARE AI & SOFTWARE LICENSE v2.0
+================================================================================
+
+Copyright (c) 2026 Himanshu Tapde (B.E. Computer Engineering)
+Project: PulmoSight Clinical AI Pro — Autonomous Thoracic Diagnostic Platform
+Repository: https://github.com/HimanshuTapadia/PulmoSight-Pro
+Live Deployment: https://pulmosight.tapadia.workers.dev
+
+All Rights Reserved under International Copyright Law, the Indian Copyright Act
+(1957), and applicable Intellectual Property Statutes.
+
+--------------------------------------------------------------------------------
+1. DEFINITIONS
+--------------------------------------------------------------------------------
+  a) "Software" refers to the PulmoSight Clinical AI source code, frontend React
+     application, Flask inference server, database schemas, automated test suites,
+     research artifacts, and documentation.
+  b) "Model Assets" refers to the fine-tuned DenseNet121 neural network weights
+     (pulmosight_pro_94acc.keras), 5-view Test-Time Augmentation (TTA) pipelines,
+     Asymmetric Clinical Safety Net algorithms, Out-of-Distribution (OOD)
+     gatekeeper thresholds, and Grad-CAM activation hooks.
+  c) "Author" refers to Himanshu Tapadia, sole creator, researcher, and
+     copyright holder.
+
+--------------------------------------------------------------------------------
+2. GRANT OF LIMITED SOURCE-AVAILABLE LICENSE
+--------------------------------------------------------------------------------
+Permission is hereby granted, free of charge, to any individual obtaining a copy
+of this Software and associated documentation files, strictly for the following
+non-commercial purposes:
+
+  a) Personal Evaluation & Technical Recruitment Assessment:
+     Viewing, inspecting, and executing the Software locally or via the official
+     live deployment to evaluate the Author's software engineering, deep learning,
+     cloud architecture, and system security capabilities.
+
+  b) Academic & Peer Review:
+     Studying the hybrid cloud-edge architecture, Grad-CAM explainability pipeline,
+     3-tier LLM failover design, and ISO 13485 audit logging implementation in
+     conjunction with the Author's published research paper.
+
+  c) Forking for Non-Commercial Study:
+     Forking the repository on GitHub strictly for personal learning, provided all
+     copyright headers, watermarks, and author attributions remain intact.
+
+--------------------------------------------------------------------------------
+3. STRICT PROHIBITIONS & COMMERCIAL RESTRICTIONS
+--------------------------------------------------------------------------------
+Without prior written licensing authorization from the Author, you may NOT:
+
+  a) Commercial Exploitation:
+     Sell, lease, sublicense, host as a paid SaaS, or integrate any part of the
+     Software or Model Assets into a commercial hospital, clinic, teleradiology
+     platform, or enterprise product.
+
+  b) Academic Plagiarism & Misrepresentation:
+     Submit this Software, its published research findings, its neural network
+     weights, or its documentation—in whole or in part—as your own original
+     capstone, thesis, research paper, hackathon submission, or portfolio project.
+
+  c) Removal of Attribution:
+     Strip, obfuscate, or alter any copyright notices, author credits, ISO 13485
+     audit signatures, or licensing headers within the codebase or UI.
+
+--------------------------------------------------------------------------------
+4. NEURAL NETWORK WEIGHTS & ANTI-DISTILLATION PROTECTION
+--------------------------------------------------------------------------------
+The pre-trained and fine-tuned weights (`pulmosight_pro_94acc.keras`), calibration
+thresholds, and Grad-CAM feature map extraction routines constitute proprietary
+Intellectual Property:
+
+  a) You may NOT extract, redistribute, or host the `.keras` weight files on
+     external model hubs (including Hugging Face, Kaggle Models, or AWS S3)
+     without explicit written permission.
+  b) You may NOT use outputs from PulmoSight Clinical AI to train, distill, or
+     fine-tune competing machine learning models (Model Distillation Prohibition).
+
+--------------------------------------------------------------------------------
+5. REGULATORY NOTICE & CLINICAL LIABILITY INDEMNIFICATION (SaMD DISCLAIMER)
+--------------------------------------------------------------------------------
+IMPORTANT MEDICAL & REGULATORY NOTICE:
+
+  a) Investigational CDSS Status:
+     PulmoSight Clinical AI is an investigational Clinical Decision Support System
+     (CDSS) prototype engineered for research, algorithmic demonstration, and
+     educational evaluation. It has NOT been cleared or approved as a standalone
+     Software as a Medical Device (SaMD) by the U.S. Food and Drug Administration
+     (FDA), the Central Drugs Standard Control Organization (CDSCO - India), or
+     the European Medicines Agency (EMA).
+
+  b) Mandatory Physician-in-the-Loop:
+     All diagnostic probability distributions, Grad-CAM heatmaps, and generative
+     LLM radiological reports produced by the Software are strictly adjunctive and
+     MUST be verified and signed off by a board-certified radiologist or licensed
+     medical practitioner prior to any clinical action.
+
+  c) Complete Indemnification:
+     In no event shall the Author be liable for any direct, indirect, incidental,
+     consequential, or clinical damages—including but not limited to misdiagnosis,
+     delayed treatment, false-negative or false-positive classifications, or AI
+     hallucinations—arising out of the use or inability to use the Software.
+
+--------------------------------------------------------------------------------
+6. DATA PRIVACY & HEALTHCARE GOVERNANCE (HIPAA / INDIA DPDP ACT 2023)
+--------------------------------------------------------------------------------
+Users deploying or testing the Software must ensure that no un-anonymized
+Protected Health Information (PHI) or Personally Identifiable Information (PII)
+is uploaded to public demonstration endpoints in violation of the Health Insurance
+Portability and Accountability Act (HIPAA) or the Digital Personal Data Protection
+Act, 2023 (India).
+
+--------------------------------------------------------------------------------
+7. DISCLAIMER OF WARRANTY
+--------------------------------------------------------------------------------
+THE SOFTWARE AND MODEL ASSETS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, CLINICAL ACCURACY, AND NONINFRINGEMENT.
+
+--------------------------------------------------------------------------------
+8. TERMINATION & GOVERNING LAW
+--------------------------------------------------------------------------------
+Any breach of the terms of this License automatically and immediately terminates
+your rights to use, view, or possess the Software. This License shall be governed
+by and construed in accordance with the laws of India, with exclusive jurisdiction
+in the courts of Pune, Maharashtra.
+
+--------------------------------------------------------------------------------
+9. COMMERCIAL LICENSING & CONTACT
+--------------------------------------------------------------------------------
+For commercial licensing, academic citations, or enterprise inquiries:
+
+  Author   : Himanshu Kundan Tapde
+  Degree   : B.E. in Computer Engineering
+  Email    : himanshutapde.skn.comp@gmail.com
+  GitHub   : https://github.com/Himanshu431-coder
+  LinkedIn : https://linkedin.com/in/himanshutapde
+
+================================================================================

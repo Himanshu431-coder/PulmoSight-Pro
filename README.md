@@ -470,5 +470,4 @@ See the [LICENSE](./LICENSE) file for complete statutory terms, SaMD regulatory 
 **Built with Precision Engineering for Clinical Safety 🫁 | © 2026 Himanshu Tapde. All Rights Reserved.**
 
 </div>
-```
 

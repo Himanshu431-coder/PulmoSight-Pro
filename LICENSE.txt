@@ -5,7 +5,7 @@
 
 Copyright (c) 2026 Himanshu Tapde (B.E. Computer Engineering)
 Project: PulmoSight Clinical AI Pro — Autonomous Thoracic Diagnostic Platform
-Repository: https://github.com/HimanshuTapadia/PulmoSight-Pro
+Repository: https://github.com/Himanshu431-coder/PulmoSight-Pro
 Live Deployment: https://pulmosight.tapadia.workers.dev
 
 All Rights Reserved under International Copyright Law, the Indian Copyright Act

@@ -84,7 +84,7 @@ This project is backed by formal academic research completed during the **Bachel
 
 <div align="center">
 
-| 📄 Research Artifact | 🔗 Repository Link / Verification |
+| 📄 Research Artifact | https://github.com/Himanshu431-coder/PulmoSight-Pro |
 | :--- | :--- |
 | **Publication Certificate** |  (`<img width="674" height="946" alt="Screenshot (431)" src="https://github.com/user-attachments/assets/0ec4a5a8-3025-44ab-a30a-24f8e67bd3f1" />
 | **Lead Author** | **Himanshu Tapde** (Department of Computer Engineering) |
@@ -361,7 +361,7 @@ PulmoSight-Pro/
 
 ### 1️⃣ Clone the Repository
 ```powershell
-git clone https://github.com/HimanshuTapadia/PulmoSight-Pro.git
+git clone https://github.com/Himanshu431-coder/PulmoSight-Pro.git
 cd PulmoSight-Pro
 ```
 

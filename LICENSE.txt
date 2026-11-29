@@ -21,7 +21,7 @@ All Rights Reserved under International Copyright Law, the Indian Copyright Act
      (pulmosight_pro_94acc.keras), 5-view Test-Time Augmentation (TTA) pipelines,
      Asymmetric Clinical Safety Net algorithms, Out-of-Distribution (OOD)
      gatekeeper thresholds, and Grad-CAM activation hooks.
-  c) "Author" refers to Himanshu Tapadia, sole creator, researcher, and
+  c) "Author" refers to Himanshu Tapde, sole creator, researcher, and
      copyright holder.
 
 --------------------------------------------------------------------------------
@@ -131,7 +131,7 @@ in the courts of Pune, Maharashtra.
 --------------------------------------------------------------------------------
 For commercial licensing, academic citations, or enterprise inquiries:
 
-  Author   : Himanshu Kundan Tapde
+  Author   : Himanshu Tapde
   Degree   : B.E. in Computer Engineering
   Email    : himanshutapde.skn.comp@gmail.com
   GitHub   : https://github.com/Himanshu431-coder

@@ -1,8 +1,6 @@
-
-```markdown
 <div align="center">
 
-# 🫁 PULMOSIGHT CLINICAL AI (PRO)
+# 🫁 PULMOSIGHT CLINICAL AI 🫁 
 
 ### **Autonomous Thoracic Diagnostic SaaS, Explainable Grad-CAM & Doctor-in-the-Loop Triage Platform**
 
@@ -88,17 +86,12 @@ This project is backed by formal academic research completed during the **Bachel
 
 | 📄 Research Artifact | 🔗 Repository Link / Verification |
 | :--- | :--- |
-| **Publication Certificate** | 📌 [View Official Publication Certificate (`docs/research_certificate.png`)](./docs/research_certificate.png) |
-| **Full Research Manuscript** | 📘 [Read Published Research Paper (`docs/research_paper.pdf`)](./docs/research_paper.pdf) |
-| **Lead Author** | **Himanshu Tapadia** (Department of Computer Engineering) |
+| **Publication Certificate** |  (`<img width="674" height="946" alt="Screenshot (431)" src="https://github.com/user-attachments/assets/0ec4a5a8-3025-44ab-a30a-24f8e67bd3f1" />
+| **Lead Author** | **Himanshu Tapde** (Department of Computer Engineering) |
 | **Research Domain** | Medical Computer Vision, Explainable Deep Learning (Grad-CAM), Clinical Decision Support Systems |
 
 </div>
 
->
-> <div align="center">
->   <img src="./docs/research_certificate.png" alt="Published Research Paper Certificate - Himanshu Tapde" width="750" />
-> </div>
 
 ---
 
@@ -167,9 +160,7 @@ L     Cancer     |    2     |      5     |      6       |     337*    |  (*343 w
 ## 🔬 Mathematical & Algorithmic Pipeline
 
 ### 1. 5-View Test-Time Augmentation (TTA) Formulation
-Given an input radiograph $I \in \mathbb{R}^{224 \times 224 \times 3}$, we construct a 5-view transformation set $\mathcal{T}(I)$:
-
-$$\mathcal{T}(I) = \left\{ I, \; \text{Flip}_H(I), \; \text{Clip}(1.10 \cdot I), \; \text{Clip}(0.90 \cdot I), \; \text{Flip}_H(\text{Clip}(1.05 \cdot I)) \right\}$$
+Given an input radiograph $I \in \mathbb{R}^{224 \times 224 \times 3}$, we construct a 5-view transformation set:\$$\mathcal{T}(I) = \left\{ I, \; \text{Flip}_H(I), \; \text{Clip}(1.10 \cdot I), \; \text{Clip}(0.90 \cdot I), \; \text{Flip}_H(\text{Clip}(1.05 \cdot I)) \right\}$$
 
 The ensemble probability vector $\hat{\mathbf{p}} \in [0,1]^4$ is computed by averaging softmax activations across all 5 views in a single vectorized forward pass:
 
@@ -460,10 +451,10 @@ Engineered with strict healthcare cybersecurity and regulatory standards:
 
 ### **Himanshu Tapde**
 **B.E. in Computer Engineering**  
-*Published AI Researcher | AI & Data Science Enthusiast*
+*Published AI Researcher | Data Science & Machine Learning Enthusiast*
 
-[![GitHub](https://img.shields.io/badge/GitHub-HimanshuTapadia-181717?style=for-the-badge&logo=github)](https://github.com/Himanshu431-coder)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Himanshu_Tapadia-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/himanshutapde)
+[![GitHub](https://img.shields.io/badge/GitHub-HimanshuTapde-181717?style=for-the-badge&logo=github)](https://github.com/Himanshu431-coder)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Himanshu_Tapde-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/himanshutapde)
 [![Email](https://img.shields.io/badge/Email-himanshutapde.skn.comp@gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:himanshutapde.skn.comp@gmail.com)
 
 </div>
@@ -481,4 +472,3 @@ See the [LICENSE](./LICENSE) file for complete statutory terms, SaMD regulatory 
 </div>
 ```
 
----
